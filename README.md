@@ -2,6 +2,9 @@
 
 A Spotify-style music player built with **React 18 + TypeScript + Vite** and **Tailwind CSS**. It streams 30-second previews from the free, keyless **iTunes Search API** and reproduces Spotify's signature *persistent player* — playback keeps going as you browse.
 
+## Live Demo
+[https://echo-music-sample.vercel.app/](https://echo-music-sample.vercel.app/)
+
 ## Features
 - Global audio player (React **Context API** + a single shared `Audio` element) that survives navigation between playlists and search
 - Full transport controls: play/pause, next/previous, **seekable** progress bar, and volume
